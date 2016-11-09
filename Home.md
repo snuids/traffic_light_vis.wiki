@@ -1,5 +1,5 @@
 # Traffic Light Visualization
-Kibana 4.4 version of http://logz.io/blog/kibana-visualizations/
+Kibana 5.0 version of http://logz.io/blog/kibana-visualizations/
 
 Split chart option added.
 
